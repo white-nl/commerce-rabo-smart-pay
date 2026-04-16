@@ -1,0 +1,9 @@
+<div class="rabo-smart-pay-form">
+    <div class="payment-brand-select select">
+        <select name="paymentBrand">
+            {% for brand in paymentBrands %}
+                <option value="{{ brand.name }}">{{ brand.name|capitalize }}</option>
+            {% endfor %}
+        </select>
+    </div>
+</div>

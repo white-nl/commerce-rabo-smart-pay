@@ -1,0 +1,32 @@
+{% from "_includes/forms" import autosuggestField, booleanMenuField %}
+
+{{ autosuggestField({
+    label: 'Sign Key'|t('commerce-rabo-smart-pay'),
+    id: 'signKey',
+    class: 'ltr',
+    name: 'signKey',
+    required: true,
+    suggestEnvVars: true,
+    value: gateway.getSignKey(false),
+    errors: gateway.getErrors('signKey'),
+}) }}
+
+{{ autosuggestField({
+    label: 'Refresh Token'|t('commerce-rabo-smart-pay'),
+    id: 'refreshToken',
+    class: 'ltr',
+    name: 'refreshToken',
+    required: true,
+    suggestEnvVars: true,
+    value: gateway.getRefreshToken(false),
+    errors: gateway.getErrors('refreshToken'),
+}) }}
+
+{{ booleanMenuField({
+    label: 'Test Mode'|t('commerce-rabo-smart-pay'),
+    id: 'testMode',
+    name: 'testMode',
+    includeEnvVars: true,
+    value: gateway.getTestMode(false),
+    errors: gateway.getErrors('testMode'),
+}) }}

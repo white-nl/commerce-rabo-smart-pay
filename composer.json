@@ -1,0 +1,48 @@
+{
+  "name": "white-nl/commerce-rabo-smart-pay",
+  "description": "Official Rabo Smart Pay Plugin for Craft 4",
+  "type": "craft-plugin",
+  "license": "proprietary",
+  "support": {
+    "issues": "https://github.com/white-nl/commerce-rabo-smart-pay/issues?state=open",
+    "source": "https://github.com/white-nl/commerce-rabo-smart-pay",
+    "docs": "https://user-guide.white.nl/rabo-smart-pay/",
+    "rss": "https://github.com/white-nl/commerce-rabo-smart-pay/releases.atom"
+  },
+  "require": {
+    "php": "^8.0.2",
+    "craftcms/cms": "^4.17.9",
+    "craftcms/commerce": "^4.11.0",
+    "rabobank/omnikassa-sdk": "^1.18.2"
+  },
+  "require-dev": {
+    "craftcms/ecs": "dev-main",
+    "craftcms/phpstan": "dev-main"
+  },
+  "autoload": {
+    "psr-4": {
+      "white\\rabo\\smart\\pay\\": "src/"
+    }
+  },
+  "extra": {
+    "handle": "commerce-rabo-smart-pay",
+    "name": "Rabo Smart Pay",
+    "developer": "WHITE Digital Agency",
+    "documentationUrl": "https://user-guide.white.nl/rabo-smart-pay/"
+  },
+  "scripts": {
+    "check-cs": "ecs check --ansi",
+    "fix-cs": "ecs check --ansi --fix",
+    "phpstan": "phpstan --memory-limit=1G"
+  },
+  "config": {
+    "sort-packages": true,
+    "platform": {
+      "php": "8.0.2"
+    },
+    "allow-plugins": {
+      "yiisoft/yii2-composer": true,
+      "craftcms/plugin-installer": true
+    }
+  }
+}
